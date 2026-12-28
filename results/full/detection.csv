@@ -1,0 +1,57 @@
+method,kind,n,found,lo,hi,with_timing,delay_s
+own history,plateau,59,0.305,0.186,0.424,0.305,0.045
+own history,continuous,47,0.426,0.298,0.574,0.426,6.48
+own history,playback,49,0.163,0.061,0.266,0.163,0.855
+own history,suppress,61,0.0,0.0,0.0,1.0,0.36
+own history,flooding,58,0.19,0.103,0.293,1.0,0.045
+own history,frozen,50,0.02,0.0,0.06,0.02,8.595
+own history,drift,50,0.3,0.18,0.44,0.3,6.12
+own history,noise,50,0.72,0.6,0.84,0.72,0.653
+own history,silent,50,0.0,0.0,0.0,1.0,0.36
+own history,stuck_elsewhere,40,0.45,0.3,0.6,0.45,0.202
+own history,offset,40,0.4,0.25,0.55,0.4,0.63
+own history,ramp_hold,40,0.375,0.225,0.525,0.375,6.795
+own history,partial_loss,40,0.0,0.0,0.0,1.0,0.54
+own history,babbling,40,0.0,0.0,0.0,1.0,0.045
+isolation forest,plateau,59,0.0,0.0,0.0,0.0,
+isolation forest,continuous,47,0.0,0.0,0.0,0.0,
+isolation forest,playback,49,0.0,0.0,0.0,0.0,
+isolation forest,suppress,61,0.016,0.0,0.049,1.0,0.36
+isolation forest,flooding,58,0.0,0.0,0.0,1.0,0.045
+isolation forest,frozen,50,0.0,0.0,0.0,0.0,
+isolation forest,drift,50,0.0,0.0,0.0,0.0,
+isolation forest,noise,50,0.0,0.0,0.0,0.0,
+isolation forest,silent,50,0.0,0.0,0.0,1.0,0.36
+isolation forest,stuck_elsewhere,40,0.0,0.0,0.0,0.0,
+isolation forest,offset,40,0.0,0.0,0.0,0.0,
+isolation forest,ramp_hold,40,0.0,0.0,0.0,0.0,
+isolation forest,partial_loss,40,0.0,0.0,0.0,1.0,0.54
+isolation forest,babbling,40,0.0,0.0,0.0,1.0,0.045
+linear virtual sensors,plateau,59,0.763,0.644,0.864,0.763,0.135
+linear virtual sensors,continuous,47,0.936,0.851,1.0,0.936,1.598
+linear virtual sensors,playback,49,0.959,0.898,1.0,0.959,0.225
+linear virtual sensors,suppress,61,0.623,0.492,0.738,1.0,0.36
+linear virtual sensors,flooding,58,0.672,0.552,0.793,1.0,0.045
+linear virtual sensors,frozen,50,0.56,0.42,0.7,0.56,1.98
+linear virtual sensors,drift,50,0.96,0.9,1.0,0.96,1.26
+linear virtual sensors,noise,50,0.66,0.52,0.78,0.66,0.72
+linear virtual sensors,silent,50,0.74,0.6,0.86,1.0,0.36
+linear virtual sensors,stuck_elsewhere,40,0.95,0.875,1.0,0.95,0.112
+linear virtual sensors,offset,40,1.0,1.0,1.0,1.0,0.112
+linear virtual sensors,ramp_hold,40,0.975,0.925,1.0,0.975,0.72
+linear virtual sensors,partial_loss,40,0.1,0.025,0.2,1.0,0.54
+linear virtual sensors,babbling,40,0.0,0.0,0.0,1.0,0.045
+neural virtual sensors,plateau,59,0.78,0.661,0.881,0.78,0.135
+neural virtual sensors,continuous,47,0.922,0.837,0.979,0.922,1.35
+neural virtual sensors,playback,49,1.0,1.0,1.0,1.0,0.27
+neural virtual sensors,suppress,61,0.639,0.525,0.754,1.0,0.36
+neural virtual sensors,flooding,58,0.713,0.592,0.822,1.0,0.045
+neural virtual sensors,frozen,50,0.607,0.48,0.733,0.607,2.07
+neural virtual sensors,drift,50,1.0,1.0,1.0,1.0,1.125
+neural virtual sensors,noise,50,0.753,0.64,0.867,0.753,0.54
+neural virtual sensors,silent,50,0.753,0.633,0.867,1.0,0.36
+neural virtual sensors,stuck_elsewhere,40,0.992,0.975,1.0,0.992,0.09
+neural virtual sensors,offset,40,1.0,1.0,1.0,1.0,0.09
+neural virtual sensors,ramp_hold,40,0.975,0.925,1.0,0.975,0.675
+neural virtual sensors,partial_loss,40,0.092,0.017,0.192,1.0,0.54
+neural virtual sensors,babbling,40,0.008,0.0,0.025,1.0,0.045
